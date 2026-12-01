@@ -16,5 +16,3 @@ Der Guide ist nach den verschiedenen Rollen eines typischen Produktteams struktu
 Oft überschneiden sich die Rollen eines Produktteams. Beispielsweise wird <sbb-link  type="button" href="/{{page.lang}}/accessibility/roles/development/">eine Entwicklerin oder ein Entwickler</sbb-link> häufig auch statischen <sbb-link  type="button" href="/{{page.lang}}/accessibility/roles/content-design/">Content</sbb-link> einpflegen. Es ist also sinnvoll, sich auch mit den Empfehlungen der anderen Rollen vertraut zu machen. {.lead}
 
 Dieser Guide bietet eine Anleitung, wie die wichtigsten Punkte zur barrierefreien Produktentwicklung angegangen werden können. Für ein vollständig barrierefreies Produkt, das entsprechend zertifiziert werden kann, sind jedoch noch zusätzliche Schritte notwendig. Die dazu nötigen Dokumente sind in den <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/further-information/">weiteren Informationen</sbb-link> vermerkt. {.lead}
-
-Rückmeldungen zu diesem Guide bitte an: <sbb-link  type="button" href="mailto:ux@sbb.ch">ux@sbb.ch</sbb-link>. {.lead}

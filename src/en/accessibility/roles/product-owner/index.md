@@ -11,7 +11,7 @@ order: 1
 You have the overall responsibility for a product.
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Sensitize yourself and your product team{.with-icon}
-Familiarize yourself and your team with the topic of accessibility. Each role in your product team plays an important role for the implementation of barrier-free solutions. If you have questions or need further support, get in touch with your <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/contact/">contacts</sbb-link>. {.lead}
+Familiarize yourself and your team with the topic of accessibility. Each role in your product team plays an important role for the implementation of barrier-free solutions. {.lead}
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Consider accessibility in each story{.with-icon}
 Ensure that accessibility is considered in each story and is adopted as an acceptance criterion. This will save you a great deal of corrective work and stress. Barrier-free products are the result of continuous consideration of measures that contribute to accessibility. {.lead}

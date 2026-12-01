@@ -15,5 +15,3 @@ Le guide est structuré selon les différents rôles d’une équipe produit typ
 Les rôles d’une équipe de produit se chevauchent souvent. Un  <sbb-link  type="button" href="/{{page.lang}}/accessibility/roles/development/">développeur</sbb-link> par exemple peut être amené à gérer du <sbb-link  type="button" href="/{{page.lang}}/accessibility/roles/content-design/">contentu</sbb-link> statique. Il est donc utile de se familiariser avec les recommandations relatives aux autres rôles. {.lead}
 
 Ce guide explique comment aborder les points clés du développement de produits sans obstacles. Des démarches supplémentaires seront nécessaires pour pouvoir proposer un produit entièrement accessible et certifié en conséquence. Les documents requis pour ce faire sont indiqués dans les <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/further-information/">informations complémentaires</sbb-link>. {.lead}
-
-Pour toute question ou remarque à propos de ce guide, veuillez vous adresser à : <sbb-link  type="button" href="mailto:ux@sbb.ch">ux@sbb.ch</sbb-link>. {.lead}

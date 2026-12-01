@@ -16,5 +16,3 @@ The guide is structured using the different roles within a typical product team.
 Often the roles of a product team overlap. For example, a <sbb-link  type="button" href="/{{page.lang}}/accessibility/roles/development/">developer</sbb-link> will often also deal with static <sbb-link  type="button" href="/{{page.lang}}/accessibility/roles/content-design/">content</sbb-link>. It is also sensible to get to know the recommendations for the other roles. {.lead}
 
 This guide provides guidance on how to address the key issues of barrier-free product development. However, for a completely accessible product that can be certified as such, further steps are required. Additional documents are noted in <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/further-information/">further information</sbb-link>. {.lead}
-
-Please send feedback on this guide to: <sbb-link  type="button" href="mailto:ux@sbb.ch">ux@sbb.ch</sbb-link> {.lead}

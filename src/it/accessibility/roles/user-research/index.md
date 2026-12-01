@@ -16,7 +16,7 @@ Impara a conoscere le diverse forme di disabilità e il modo in cui queste incid
 Guide su diverse disabilità: <sbb-link  type="button" target="_blank" href="https://webaim.org/intro/#people">https://webaim.org/intro/#people</sbb-link>
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Coinvolgi persone con disabilità{.with-icon}
-Come nel caso di tutte le altre e gli altri utenti, anche le persone con disabilità possono essere contattate per alcune domande o coinvolte in test sulla usability. Una possibilità è richiedere la collaborazione del comitato disabili delle FFS, per esempio, rivolgendoti ai tuoi <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/contact/">contatti</sbb-link>. {.lead}
+Come nel caso di tutte le altre e gli altri utenti, anche le persone con disabilità possono essere contattate per alcune domande o coinvolte in test sulla usability. {.lead}
 
 Consigli sul coinvolgimento di utenti: <sbb-link  type="button" target="_blank" href="https://www.w3.org/WAI/test-evaluate/involving-users">https://www.w3.org/WAI/test-evaluate/involving-users</sbb-link>
 

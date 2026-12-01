@@ -16,7 +16,7 @@ Mache dich mit den verschiedenen Arten von Behinderungen und wie diese die User 
 Einführungen zu verschiedenen Behinderungen: <sbb-link  type="button" target="_blank" href="https://webaim.org/intro/#people">https://webaim.org/intro/#people</sbb-link>
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Beziehe Personen mit Behinderungen mit ein{.with-icon}
-Wie bei allen Nutzerinnen und Nutzern kannst du auch bei Menschen mit Behinderungen nachfragen oder sie zu Usability Tests einladen. Dies geht beispielsweise über den Behindertenbeirat oder die verschidenen BehiG-Facharbeitsgruppen der SBB. Wende dich dazu an deine <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/contact/">Kontakte</sbb-link>. {.lead}
+Wie bei allen Nutzerinnen und Nutzern kannst du auch bei Menschen mit Behinderungen nachfragen oder sie zu Usability Tests einladen. Dies geht beispielsweise über die verschidenen BehiG-Facharbeitsgruppen der SBB. {.lead}
 
 Tipps zum Usereinbezug: <sbb-link  type="button" target="_blank" href="https://www.w3.org/WAI/test-evaluate/involving-users">https://www.w3.org/WAI/test-evaluate/involving-users</sbb-link>
 

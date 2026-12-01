@@ -10,7 +10,7 @@ order: 1
 Tu as la responsabilité globale d’un produit.
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Informe-toi et informe ton équipe produit{.with-icon}
-Jette un coup d’œil aux autres rôles présentés dans ce document, cela te donnera un aperçu du travail qui attend ton équipe de produit en matière d’accessibilité. Si tu as des questions ou si tu as besoin d’aide, adresse-toi à tes <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/contact/">contacts</sbb-link>. {.lead}
+Jette un coup d’œil aux autres rôles présentés dans ce document, cela te donnera un aperçu du travail qui attend ton équipe de produit en matière d’accessibilité. {.lead}
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Tiens compte de l’accessibilité pour chaque story{.with-icon}
 Veille à ce que l’accessibilité soit prise en compte dans chaque story et à ce qu’elle soit considérée comme un critère d’acceptation du produit. Cela t’épargnera de nombreux désagréments. Ces mesures tout au long du processus de création du produit permettront d’obtenir un produit accessible à tous. {.lead}

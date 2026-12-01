@@ -11,7 +11,7 @@ order: 1
 Du trägst die Gesamtverantwortung für ein Produkt.
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Sensibilisiere dich und dein Produktteam{.with-icon}
-Mache dich und dein Team mit dem Thema Barrierefreiheit vertraut. Jede Rolle in deinem Produktteam spielt eine tragende Rolle, damit barrierefreie Entwicklung umgesetzt werden kann. Wenn du Fragen hast oder weitere Unterstützung beiziehen möchtest, kannst du dich an deine <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/contact/">Kontakte</sbb-link> wenden. {.lead}
+Mache dich und dein Team mit dem Thema Barrierefreiheit vertraut. Jede Rolle in deinem Produktteam spielt eine tragende Rolle, damit barrierefreie Entwicklung umgesetzt werden kann. {.lead}
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Berücksichtige Barrierefreiheit in jeder Story{.with-icon}
 Achte darauf, dass Barrierefreiheit in jeder Story mitgedacht und als Abnahmekriterium mit aufgenommen wird. Du ersparst dir damit aufwendiges Nachbessern und viel Ärger. Barrierefrei Produkte entstehen durch ein kontinuierliches Berücksichtigen von Massnahmen, welche zur Barrierefreiheit beitragen. {.lead}

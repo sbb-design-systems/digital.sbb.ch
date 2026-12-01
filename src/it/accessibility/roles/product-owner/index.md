@@ -11,7 +11,7 @@ order: 1
 Tu hai la completa responsabilità per un prodotto.
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Raccogli informazioni per te e il tuo team di prodotto{.with-icon}
-Raccogli informazioni per te e il tuo team di prodotto. Dai uno sguardo anche agli altri ruoli descritti in questo documento per avere un’idea più ampia di cosa debba fare il tuo team di prodotto per l’accessibilità. Per eventuali domande o richieste di assistenza puoi rivolgerti ai <sbb-link  type="button" href="/{{page.lang}}/accessibility/introduction/contact/">contatti</sbb-link> indicati. {.lead}
+Raccogli informazioni per te e il tuo team di prodotto. Dai uno sguardo anche agli altri ruoli descritti in questo documento per avere un’idea più ampia di cosa debba fare il tuo team di prodotto per l’accessibilità. {.lead}
 
 ## <sbb-icon name="circle-tick-medium"></sbb-icon> Tieni conto dell’accessibilità in ogni storia{.with-icon}
 È importante ragionare sull’accessibilità senza barriere in ogni storia e considerarla un criterio per l’approvazione. Questo consente di risparmiare tempo e fastidi ed evita di dover intervenire a posteriori. {.lead}
