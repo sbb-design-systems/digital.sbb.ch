@@ -10,8 +10,16 @@ order: 2
 ---
 
 <p class="lead">Additional colors may be used with the agreement of Communications. Each use of these colors must be presented to Communications and expressly approved. Additional colors may be used only for very specific areas. Anywhere that the CD colour palette is no longer sufficient for UX reasons. For example for info boxes or similar.</p>
-<div class="color-group">
-  {%- for colors, color in colors.additional | sortColorsByOrder -%} 
-    {% include "../../../../_includes/color-new.njk" %}
+
+<sbb-toggle class="color-switch" size="m" value="light">
+    <sbb-toggle-option class="switch" icon-name="sunshine-small" value="light" checked></sbb-toggle-option>
+    <sbb-toggle-option class="switch" icon-name="moon-small" value="dark"></sbb-toggle-option>
+</sbb-toggle>
+
+<div class="color-group" id="color-group" data-mode="light">
+  {%- for colors, color in colors.additional | sortColorsByOrder -%}
+      {% include "../../../../_includes/color-new.njk" %}
   {%- endfor -%}
 </div>
+
+<script src="{{ '/assets/js/color-switch.js' | assetHash }}" defer></script>

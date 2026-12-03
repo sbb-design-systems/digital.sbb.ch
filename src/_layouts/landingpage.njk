@@ -1,15 +1,15 @@
 ---
 layout: base.njk
 ---
-
 {% if availablelanguages.length %}
+
+<sbb-container color="white" style="padding-bottom: var(--sbb-spacing-responsive-xs);">
   {% include "../_includes/fallback-languages.njk" %}
+</sbb-container>
   {% include "../_includes/fallback-content.njk" %}
+
 {% else %}
 <div role="main">
     {{ content | safe }}
 </div>
-{% endif %}
-
-{% if availablelanguages.length %}
 {% endif %}

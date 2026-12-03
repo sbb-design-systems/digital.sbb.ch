@@ -1,6 +1,9 @@
 {% if availablelanguages.length %}
     {%- for defaultcontent in collections.all | defaultlanguagecontent(page.url) -%}
+        {% if layout == "landingpage.njk" %}
+        {% else %}
         {% include "../_includes/fallback-title.njk" %}
+        {% endif %}
         {{ defaultcontent.content | safe }}
     {%- endfor -%}
 {% endif %}

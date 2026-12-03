@@ -9,8 +9,16 @@ order: 2
 ---
 
 <p class="lead">L’utilisation de couleurs supplémentaires nécessite l’autorisation de la gestion de la marque. Chaque utilisation de ces couleurs doit être soumise à la gestion de la marque et expressément approuvée. Ces couleurs supplémentaires sont réservées à des usages bien précis, à savoir lorsque la gamme de couleurs correspondant au Corporate Design n’est pas suffisante pour garantir l’expérience utilisateur. Exemple: pour un encadré ou un élément similaire.</p>
-<div class="color-group">
-  {%- for colors, color in colors.additional | sortColorsByOrder -%} 
-    {% include "../../../../_includes/color-new.njk" %}
+
+<sbb-toggle class="color-switch" size="m" value="light">
+    <sbb-toggle-option class="switch" icon-name="sunshine-small" value="light" checked></sbb-toggle-option>
+    <sbb-toggle-option class="switch" icon-name="moon-small" value="dark"></sbb-toggle-option>
+</sbb-toggle>
+
+<div class="color-group" id="color-group" data-mode="light">
+  {%- for colors, color in colors.additional | sortColorsByOrder -%}
+      {% include "../../../../_includes/color-new.njk" %}
   {%- endfor -%}
 </div>
+
+<script src="{{ '/assets/js/color-switch.js' | assetHash }}" defer></script>
