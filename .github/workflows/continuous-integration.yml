@@ -42,6 +42,12 @@ jobs:
           cache: 'npm'
           node-version-file: '.nvmrc'
       - run: npm ci
+      - name: Datenquellen prüfen
+        run: |
+          for file in icons pictograms lyne/stories lyne/releases; do
+            echo "Prüfe $file"
+            timeout 30s node -e 'require(process.argv[1])().catch(e => { console.error(e); process.exitCode = 1; })' "./src/_data/$file.js" || exit $?
+          done
       - run: npm run build
       - uses: actions/upload-artifact@v4
         if: github.ref == 'refs/heads/main'
