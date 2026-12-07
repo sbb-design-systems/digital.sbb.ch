@@ -9,6 +9,14 @@ runs:
         mkdir -p "$HOME/.local/bin"
         cd "$HOME/.local/bin"
 
+
+        curl -sS -L --max-time 30 -D /tmp/mint-headers \
+          -o /tmp/mint-response \
+          -w 'GitHub API HTTP: %{http_code}\n' \
+          https://api.github.com/repos/mintoolkit/mint/releases
+        grep -iE '^(x-ratelimit-remaining|x-ratelimit-reset|retry-after):' /tmp/mint-headers || true
+        jq -r 'if type == "array" then "Releases: \(length)" else "API-Meldung: \(.message // "unbekannt")" end' /tmp/mint-response
+
         # Get the current released tag_name
         VER=$(curl -sL https://api.github.com/repos/mintoolkit/mint/releases \
           | grep tag_name | head -n1 | cut -d'"' -f4)
