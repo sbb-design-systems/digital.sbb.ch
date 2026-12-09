@@ -1,0 +1,11 @@
+{% if language == "de" %}
+<sbb-toggle-slide class="demo-item" aria-label="Check-in für die Reise">
+    <sbb-toggle-slide-unchecked-label>Zum Einchecken nach rechts schieben</sbb-toggle-slide-unchecked-label>
+    <sbb-toggle-slide-checked-label>Zum Auschecken nach links schieben</sbb-toggle-slide-checked-label>
+</sbb-toggle-slide>
+{% else %}
+<sbb-toggle-slide class="demo-item" aria-label="Journey check-in">
+    <sbb-toggle-slide-unchecked-label>Slide right to check in</sbb-toggle-slide-unchecked-label>
+    <sbb-toggle-slide-checked-label>Slide left to check out</sbb-toggle-slide-checked-label>
+</sbb-toggle-slide>
+{% endif %}

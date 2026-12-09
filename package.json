@@ -37,8 +37,8 @@
     "dependencies": {
         "@11ty/eleventy-fetch": "^5.1.0",
         "@lit-labs/eleventy-plugin-lit": "^1.0.6",
-        "@sbb-esta/lyne-elements": "^5.15.0",
-        "@sbb-esta/lyne-elements-experimental": "^5.15.0",
+        "@sbb-esta/lyne-elements": "^5.16.0",
+        "@sbb-esta/lyne-elements-experimental": "^5.16.0",
         "@webcomponents/template-shadowroot": "^0.2.1",
         "chokidar": "^5.0.0",
         "cpx2": "^9.0.0",

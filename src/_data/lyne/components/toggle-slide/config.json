@@ -1,0 +1,24 @@
+{
+    "tag": "toggle-slide",
+    "system": "lyne",
+    "list": "components",
+    "figmaUrl": "https://www.figma.com/design/mWknI2rC5DJmOgRO61WKai/Lyne-Components?node-id=19880-333645&p=f&t=SbbuSgyOt5DuGmZ9-11",
+    "released": true,
+    "language": {
+        "de": true,
+        "fr": false,
+        "it": false,
+        "en": true
+    },
+    "order": 9000,
+    "categories":["Form"],
+    "keywords": ["Switch", "Toggle", "Checkbox", "Slide to confirm", "Swipe to confirm", "Confirmation"],
+    "hasTabs": true,
+    "tabs": {
+        "hasOverview": true,
+        "hasStorybook": true,
+        "hasImplementation": true
+    },
+    "showInFirstLevel": true,
+    "similar": ["checkbox", "toggle-check"]
+}
